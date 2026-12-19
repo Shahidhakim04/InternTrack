@@ -178,7 +178,25 @@ npm --prefix .\server test
 
 ## Screenshots / Demonstration
 
-No genuine screenshots or hosted demonstration are included at this time. The [`screenshots/` guide](screenshots/README.md) lists the requested views to capture from a locally running application; no placeholder or unrelated images are used. Follow the setup steps above to run the application locally.
+The following screenshots show the main features and user interface of InternTrack.
+
+### 1. Login Page
+![Login Page](screenshots/login.png)
+
+### 2. Registration Page
+![Registration Page](screenshots/Registraion.png)
+
+### 3. Dashboard
+![Dashboard](screenshots/Dashboard.png)
+
+### 4. Applications Page
+![Applications Page](screenshots/Application.png)
+
+### 5. Add / Edit Application
+![Application Form](screenshots/add_edit_application.png)
+
+### 6. Profile Page
+![Profile Page](screenshots/Profile.png)
 
 ## AI-Assisted Development Experience with Code0
 
