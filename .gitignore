@@ -1,0 +1,27 @@
+node_modules/
+.env
+.env.*
+!.env.example
+dist/
+build/
+coverage/
+.DS_Store
+/.code0/
+
+# Environment variables and secrets
+.env
+.env.*
+*.env
+!*.env.example
+
+# Database credentials
+atlas-credentials.env
+
+# Dependencies
+node_modules/
+
+# Build files
+dist/
+
+# Logs
+*.log
